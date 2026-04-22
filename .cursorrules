@@ -1,0 +1,48 @@
+# XRPLBuilder — Cursor Rules
+
+You are working on XRPLBuilder, an AI-powered XRPL development assistant with 23 MCP tools.
+
+## Key Facts
+- MCP server: `python -m src.mcp.server` (23 tools, 15 resources, 5 prompts)
+- 5 paradigms: WASM, EVM, Native, Hooks, Cross-Chain
+- RAG-powered code generation via ChromaDB
+
+## Tools by Milestone
+- M1 WASM (6): get_wasm_context, generate_wasm_code, ask_wasm, generate_wasm_tests, get_wasm_workflow, validate_wasm_code
+- M2 EVM (5): generate_evm_code, ask_evm, get_evm_context, generate_evm_tests, deploy_evm_guide
+- M3 Native (4): generate_native_code, ask_native, get_native_context, generate_hooks_code
+- M4 Cross-Chain (3): generate_bridge_code, generate_ibc_code, ask_bridging
+- M5 Orchestrator (5): orchestrate_dapp, orchestrate_hooks, generate_backend, generate_frontend, generate_indexer
+
+## XRPL Rules
+- WASM: Rust → wasm32-unknown-unknown, deploy via ContractCreate, 64KB limit, no floats
+- EVM: Solidity on XRPL EVM sidechain (chain 1440001 testnet), Hardhat/Foundry
+- Native: xrpl.js/xrpl-py, AMM/DEX/Escrow are native (no contracts needed)
+- Hooks: C → WASM, deploy via SetHook, guard conditions
+- Bridge: XChain protocol for XRPL↔EVM transfers
+
+## Networks
+- XRPL Testnet: wss://s.altnet.rippletest.net:51233
+- XRPL Mainnet: wss://xrplcluster.com
+- EVM Testnet: https://rpc.testnet.xrplevm.org (chain 1440001)
+- EVM Devnet: https://rpc.devnet.xrplevm.org (chain 1440002)
+
+## Project Structure
+```
+src/mcp/server.py          # Main MCP server
+src/mcp/tools/             # 23 tool implementations
+src/mcp/resources/         # 15 static knowledge resources
+src/mcp/prompts/           # 5 workflow templates
+src/embeddings/            # Vector DB (ChromaDB)
+src/templates/             # Code generation templates
+src/rag/                   # RAG registry
+src/utils/                 # Shared utilities
+```
+
+## Commands
+```bash
+conda activate xrplbuilder
+python -m src.mcp.server
+pytest tests/ -v
+black . && ruff check .
+```

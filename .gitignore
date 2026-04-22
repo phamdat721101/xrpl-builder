@@ -1,0 +1,168 @@
+# ========================
+# Credentials & Secrets
+# ========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*.token
+*credentials*
+!*credentials*.py
+!*credentials*.md
+aws-exports.js
+.aws/
+.boto
+
+# ========================
+# Python — compiled & build
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+!apps/web/src/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.conda/
+
+# ========================
+# Testing & Coverage
+# ========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+.nox/
+.tox/
+
+# ========================
+# Linting & Type-checking
+# ========================
+.ruff_cache/
+.mypy_cache/
+.pytype/
+
+# ========================
+# WASM compiled artifacts
+# ========================
+*.wasm
+*.wat
+target/
+
+# ========================
+# EVM / Solidity compiled
+# ========================
+*.abi
+artifacts/
+cache/
+out/
+typechain/
+typechain-types/
+
+# ========================
+# Node / npm / yarn
+# ========================
+node_modules/
+.next/
+.nuxt/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.pnp.*
+
+# ========================
+# IDE
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ========================
+# Data — raw & processed
+# ========================
+# Large JSON exports (>10MB) must not be committed
+data/raw/github_repos_*.json
+data/processed/processed_chunks_*.json
+
+# Chroma DB (any location)
+chroma_db/
+data/chroma_db/
+
+# ========================
+# Logs & Benchmarks
+# ========================
+*.log
+logs/
+benchmark_results/
+
+# ========================
+# Binary & compiled files
+# ========================
+*.bin
+*.sqlite3
+*.pickle
+*.pkl
+*.o
+*.obj
+*.dylib
+*.dll
+*.class
+*.jar
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ========================
+# Docker
+# ========================
+*.tar
+docker-compose.override.yml
+
+# ========================
+# Misc
+# ========================
+archive/
+.rag-state/*
+!.rag-state/.gitkeep

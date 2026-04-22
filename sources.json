@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "description": "Single source of truth for all XRPLBuilder RAG data sources.",
+  "sdkConfig": {
+    "wasmStdlibVersion": "latest",
+    "xrplJsVersion": "latest",
+    "solidityVersion": "0.8.24",
+    "minHooksVersion": "v3"
+  },
+  "sources": [
+    {
+      "url": "https://xls.xrpl.org/xls/XLS-0101-smart-contracts.html",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "wasm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xls.xrpl.org/xls/XLS-0102-wasm-vm.html",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "wasm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://github.com/ripple/xrpl-wasm-stdlib",
+      "type": "github",
+      "milestone": "m1",
+      "category": "wasm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://github.com/ripple/xrpl-wasm-stdlib/tree/main/examples",
+      "type": "github",
+      "milestone": "m1",
+      "category": "wasm",
+      "subcategory": "examples"
+    },
+    {
+      "url": "https://github.com/ripple/xrpl-wasm-stdlib/tree/main/docs",
+      "type": "github",
+      "milestone": "m1",
+      "category": "wasm",
+      "subcategory": "docs"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/users/introduction/what-is-the-xrplevm",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/developers/interacting-with-evm/deploy-the-smart-contract",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/developers",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/bridge/general-message-passing",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "bridge"
+    },
+    {
+      "url": "https://github.com/xrplevm/node",
+      "type": "github",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://github.com/xrplevm",
+      "type": "github",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://opensource.ripple.com/docs/evm-sidechain/intro-to-evm-sidechain/",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/tutorials/how-tos",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "tutorials"
+    },
+    {
+      "url": "https://xrpl.org/docs/tutorials/javascript/amm/create-an-amm",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "tutorials"
+    },
+    {
+      "url": "https://xrpl.org/docs/tutorials/how-tos/use-specialized-payment-types/use-payment-channels/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "tutorials"
+    },
+    {
+      "url": "https://xrpl.org/docs/tutorials/payments/send-fungible-token-escrows",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "tutorials"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/client-libraries",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "reference"
+    },
+    {
+      "url": "https://xrpl.org/docs/introduction/software-ecosystem/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "reference"
+    },
+    {
+      "url": "https://github.com/XRPLF/xrpl.js",
+      "type": "github",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "sdk"
+    },
+    {
+      "url": "https://github.com/XRPLF/xrpl-py",
+      "type": "github",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "sdk"
+    },
+    {
+      "url": "https://github.com/XRPLF/xrpl-dev-portal",
+      "type": "github",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "docs"
+    },
+    {
+      "url": "https://github.com/sephynox/xrpl-rust",
+      "type": "github",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "sdk"
+    },
+    {
+      "url": "https://docs.axelar.dev/validator/external-chains/xrpl-evm/",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "axelar"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/bridge/general-message-passing",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "axelar"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/users/using-the-bridge/transfer-xrp-with-axelar",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "axelar"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/users/using-the-bridge/transfer-erc20-with-axelar",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "axelar"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/users/sending-xrp-through-ibc",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "ibc"
+    },
+    {
+      "url": "https://xrpl-hooks.readme.io",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://hooks.xrpl.org",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl-hooks.readme.io/docs/compiling-hooks",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://github.com/XRPL-Labs/xrpld-hooks",
+      "type": "github",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://hooks-builder.xrpl.org",
+      "type": "tool",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "tooling"
+    },
+    {
+      "url": "https://xrpl.to/insights/xrpl-developer-resources",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "community",
+      "subcategory": "resources"
+    },
+    {
+      "url": "https://xrpl.to/insights/xrpl-smart-contracts-hooks-guide",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "community",
+      "subcategory": "guides"
+    },
+    {
+      "url": "https://www.rumblefish.dev/blog/post/the-xrpl-hooks/",
+      "type": "blog",
+      "milestone": "m3",
+      "category": "community",
+      "subcategory": "articles"
+    },
+    {
+      "url": "https://www.xrplevm.org/blog/the-rise-of-the-xrpl-evm-sidechain",
+      "type": "blog",
+      "milestone": "m2",
+      "category": "community",
+      "subcategory": "articles"
+    },
+    {
+      "url": "https://www.xrplevm.org/blog/expanding-the-potential-of-xrpl-with-the-xrpl-evm",
+      "type": "blog",
+      "milestone": "m2",
+      "category": "community",
+      "subcategory": "articles"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/fungible-tokens/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/nfts/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/decentralized-exchange/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/payment-types/escrow/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/payment-types/payment-channels/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/accounts/multi-signing/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl.org/docs/tutorials/javascript/nfts/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/developers/smart-contracts/using-hardhat",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/developers/smart-contracts/using-foundry",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.xrplevm.org/pages/developers/smart-contracts/using-remix",
+      "type": "documentation",
+      "milestone": "m2",
+      "category": "evm",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl-hooks.readme.io/docs/hook-api",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://xrpl-hooks.readme.io/docs/state-management",
+      "type": "documentation",
+      "milestone": "m1",
+      "category": "hooks",
+      "subcategory": "official"
+    },
+    {
+      "url": "https://docs.axelar.dev/dev/general-message-passing/overview",
+      "type": "documentation",
+      "milestone": "m4",
+      "category": "bridge",
+      "subcategory": "axelar"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/protocol/transactions/types/",
+      "type": "documentation",
+      "milestone": "m3",
+      "category": "native",
+      "subcategory": "official"
+    }
+  ]
+}

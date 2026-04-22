@@ -1,0 +1,6 @@
+{
+  "wasmStdlib": { "latest": "latest", "minSupported": "latest" },
+  "xrplJs": { "latest": "latest", "minSupported": "2.0.0" },
+  "solidity": { "latest": "0.8.24", "minSupported": "0.8.0" },
+  "hooks": { "latest": "v3", "minSupported": "v3" }
+}
